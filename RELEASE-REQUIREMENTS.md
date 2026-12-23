@@ -1,0 +1,3 @@
+# Release requirements
+
+Before release: review applicable security checks and required tests against the exact commit, document exceptions, build in isolated least-privilege CI, lock dependency versions, produce checksums and a release-specific SBOM, attest and sign each distributed binary/container and verify it by digest. Use immutable tags/releases when supported. Record evidence links and verification instructions. A source archive attestation is only evidence for that exact archive, not a binary or SLSA Level 3 claim. Never weaken checks or publish if mandatory security gates fail. Use `gh attestation verify <artifact> --repo OWNER/REPO` where GitHub attestations are provided.
