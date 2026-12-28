@@ -18,3 +18,5 @@ jobs:
           grep -Eq '\[[^]]+\]\(https://github\.com/agit8or1/security-assurance/security/advisories/new\)' SECURITY.md
           grep -Eq '\[[^]]+\]\(VULNERABILITY-MANAGEMENT\.md\)' SECURITY.md
           test -s VULNERABILITY-MANAGEMENT.md
+      - name: Test workflow permissions, pins and template safeguards
+        run: /usr/bin/python3 -m unittest discover -s tests -v
